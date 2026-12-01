@@ -1,0 +1,48 @@
+Nov 27 10:31:03 kali systemd[1]: Starting gvmd.service - Greenbone Vulnerability Manager daemon (gvmd)...
+Nov 27 10:31:03 kali gvmd[2719]: init_semaphore_set: error creating semaphore file /var/lib/gvm/gvmd.sem: Permission denied
+Nov 27 10:31:03 kali gvmd[2719]:    Greenbone Vulnerability Manager version 26.41.0 (DB revision 281)
+Nov 27 10:31:03 kali gvmd[2719]: Failed to open lock file '/var/lib/openvas/gvm-checking': Permission denied
+Nov 27 10:31:03 kali gvmd[2719]: gvmd: Error trying to get checking lock
+Nov 27 10:31:03 kali systemd[1]: gvmd.service: Control process exited, code=exited, status=1/FAILURE
+Nov 27 10:31:03 kali systemd[1]: gvmd.service: Failed with result 'exit-code'.
+Nov 27 10:31:03 kali systemd[1]: Failed to start gvmd.service - Greenbone Vulnerability Manager daemon (gvmd).
+Nov 27 10:31:04 kali systemd[1]: gvmd.service: Scheduled restart job, restart counter is at 1.
+Nov 27 10:31:04 kali systemd[1]: Starting gvmd.service - Greenbone Vulnerability Manager daemon (gvmd)...
+Nov 27 10:31:04 kali gvmd[2723]: init_semaphore_set: error creating semaphore file /var/lib/gvm/gvmd.sem: Permission denied
+Nov 27 10:31:04 kali gvmd[2723]:    Greenbone Vulnerability Manager version 26.41.0 (DB revision 281)
+Nov 27 10:31:04 kali gvmd[2723]: Failed to open lock file '/var/lib/openvas/gvm-checking': Permission denied
+Nov 27 10:31:04 kali gvmd[2723]: gvmd: Error trying to get checking lock
+Nov 27 10:31:04 kali systemd[1]: gvmd.service: Control process exited, code=exited, status=1/FAILURE
+Nov 27 10:31:04 kali systemd[1]: gvmd.service: Failed with result 'exit-code'.
+Nov 27 10:31:04 kali systemd[1]: Failed to start gvmd.service - Greenbone Vulnerability Manager daemon (gvmd).
+Nov 27 10:31:04 kali systemd[1]: gvmd.service: Scheduled restart job, restart counter is at 2.
+Nov 27 10:31:04 kali systemd[1]: Starting gvmd.service - Greenbone Vulnerability Manager daemon (gvmd)...
+Nov 27 10:31:04 kali gvmd[2726]: init_semaphore_set: error creating semaphore file /var/lib/gvm/gvmd.sem: Permission denied
+Nov 27 10:31:04 kali gvmd[2726]:    Greenbone Vulnerability Manager version 26.41.0 (DB revision 281)
+Nov 27 10:31:04 kali gvmd[2726]: Failed to open lock file '/var/lib/openvas/gvm-checking': Permission denied
+Nov 27 10:31:04 kali gvmd[2726]: gvmd: Error trying to get checking lock
+Nov 27 10:31:04 kali systemd[1]: gvmd.service: Control process exited, code=exited, status=1/FAILURE
+Nov 27 10:31:04 kali systemd[1]: gvmd.service: Failed with result 'exit-code'.
+Nov 27 10:31:04 kali systemd[1]: Failed to start gvmd.service - Greenbone Vulnerability Manager daemon (gvmd).
+Nov 27 10:31:04 kali systemd[1]: gvmd.service: Scheduled restart job, restart counter is at 3.
+Nov 27 10:31:04 kali systemd[1]: Starting gvmd.service - Greenbone Vulnerability Manager daemon (gvmd)...
+Nov 27 10:31:04 kali gvmd[2729]: init_semaphore_set: error creating semaphore file /var/lib/gvm/gvmd.sem: Permission denied
+Nov 27 10:31:04 kali gvmd[2729]:    Greenbone Vulnerability Manager version 26.41.0 (DB revision 281)
+Nov 27 10:31:04 kali gvmd[2729]: Failed to open lock file '/var/lib/openvas/gvm-checking': Permission denied
+Nov 27 10:31:04 kali gvmd[2729]: gvmd: Error trying to get checking lock
+Nov 27 10:31:04 kali systemd[1]: gvmd.service: Control process exited, code=exited, status=1/FAILURE
+Nov 27 10:31:04 kali systemd[1]: gvmd.service: Failed with result 'exit-code'.
+Nov 27 10:31:04 kali systemd[1]: Failed to start gvmd.service - Greenbone Vulnerability Manager daemon (gvmd).
+Nov 27 10:31:04 kali systemd[1]: gvmd.service: Scheduled restart job, restart counter is at 4.
+Nov 27 10:31:04 kali systemd[1]: Starting gvmd.service - Greenbone Vulnerability Manager daemon (gvmd)...
+Nov 27 10:31:04 kali gvmd[2732]: init_semaphore_set: error creating semaphore file /var/lib/gvm/gvmd.sem: Permission denied
+Nov 27 10:31:04 kali gvmd[2732]:    Greenbone Vulnerability Manager version 26.41.0 (DB revision 281)
+Nov 27 10:31:04 kali gvmd[2732]: Failed to open lock file '/var/lib/openvas/gvm-checking': Permission denied
+Nov 27 10:31:04 kali gvmd[2732]: gvmd: Error trying to get checking lock
+Nov 27 10:31:04 kali systemd[1]: gvmd.service: Control process exited, code=exited, status=1/FAILURE
+Nov 27 10:31:04 kali systemd[1]: gvmd.service: Failed with result 'exit-code'.
+Nov 27 10:31:04 kali systemd[1]: Failed to start gvmd.service - Greenbone Vulnerability Manager daemon (gvmd).
+Nov 27 10:31:05 kali systemd[1]: gvmd.service: Scheduled restart job, restart counter is at 5.
+Nov 27 10:31:05 kali systemd[1]: gvmd.service: Start request repeated too quickly.
+Nov 27 10:31:05 kali systemd[1]: gvmd.service: Failed with result 'start-limit-hit'.
+Nov 27 10:31:05 kali systemd[1]: Failed to start gvmd.service - Greenbone Vulnerability Manager daemon (gvmd).

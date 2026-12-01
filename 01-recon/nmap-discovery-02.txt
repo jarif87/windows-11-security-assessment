@@ -1,0 +1,4 @@
+ sudo nmap -sn -PR 192.168.56.0/24 -oN nmap-discovery-02.txt
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-11-26 12:07 -0500
+nmap: massdns.cc:763: bool DNS::ResolverImpl::resolve_nsock(): Assertion `new_reqs.empty()' failed.
+zsh: abort      sudo nmap -sn -PR 192.168.56.0/24 -oN nmap-discovery-02.txt

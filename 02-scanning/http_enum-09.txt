@@ -1,0 +1,11 @@
+# Nmap 7.991 scan initiated Thu Nov 26 12:49:18 2026 as: /usr/lib/nmap/nmap -n -Pn -p80,443,8080 --script http-enum -oN http_enum-09.txt 192.168.56.104
+Nmap scan report for 192.168.56.104
+Host is up (0.00049s latency).
+
+PORT     STATE    SERVICE
+80/tcp   filtered http
+443/tcp  filtered https
+8080/tcp filtered http-proxy
+MAC Address: 08:00:27:FD:24:A5 (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Thu Nov 26 12:49:19 2026 -- 1 IP address (1 host up) scanned in 1.48 seconds

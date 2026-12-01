@@ -1,0 +1,52 @@
+du -sh /var/lib/gvm/scap-data
+find /var/lib/gvm/scap-data -type f | wc -l
+watch -n 60 'date; du -sh /var/lib/gvm/scap-data; find /var/lib/gvm/scap-data -type f | wc -l; pgrep -a rsync'
+watch -n 30 'date; ps -p 4791,5872,5876 -o pid,etime,stat,%cpu,cmd; sudo du -sh /var/lib/gvm/scap-data 2>/dev/null'
+sudo systemctl reset-failed gvmd
+sudo systemctl start gvmd
+sudo journalctl -u gvmd.service -b -n 120 --no-pager -o cat
+pgrep -a gvmd
+sudo systemctl status postgresql redis-server@openvas ospd-openvas --no-pager -l
+watch -n 30 'date; ps -p 4791,5872,5876 -o pid,etime,stat,%cpu,cmd; sudo du -sh /var/lib/gvm/scap-data 2>/dev/null'
+sudo stat -c '%U:%G %a %n' /var/lib/openvas/gvm-helping
+sudo namei -l /var/lib/openvas/gvm-helping
+pgrep -a gvmd
+sudo ls -lah /var/lib/openvas/
+sudo chown _gvm:_gvm \\
+/var/lib/openvas/gvm-helping \\
+/var/lib/openvas/gvm-serving
+sudo stat -c '%U:%G %a %n' /var/lib/openvas/gvm-*
+sudo systemctl reset-failed gvmd\
+sudo systemctl start gvmd
+sudo ls -ld /var/lib/openvas /var/log/gvm /run/gvmd
+/var/lib/openvas/gvm-helping \\
+/var/log/gvm/gvmd.log
+sudo namei -l /var/log/gvm/gvmd.log
+sudo systemctl show gvmd \\
+sudo chown _gvm:_gvm /var/log/gvm/gvmd.log
+sudo stat -c '%U:%G %a %n' /var/log/gvm/gvmd.log
+sudo systemctl reset-failed gvmd
+sudo systemctl start gvmd
+sudo systemctl status gvmd --no-pager -l
+sudo journalctl -u gvmd -b -n 60 --no-pager -l
+sudo systemctl stop gvmd
+sudo chown _gvm:_gvm /var/lib/openvas/gvm-helping
+sudo stat -c '%U:%G %a %n' /var/lib/openvas/gvm-helping
+sudo -u _gvm test -w /var/log/gvm/gvmd.log && echo "LOG WRITABLE" || echo "LOG NOT WRITABLE"\
+sudo -u _gvm test -w /var/lib/openvas/gvm-helping && echo "LOCK WRITABLE" || echo "LOCK NOT WRITABLE"
+sudo systemctl reset-failed gvmd
+sudo systemctl start gvmd
+sudo systemctl status gvmd --no-pager -l
+sudo systemctl status gvmd --no-pager -l
+sudo journalctl -u gvmd -b -n 50 --no-pager -o cat
+sudo tail -n 50 /var/log/gvm/gvmd.log
+sudo gvm-check-setup
+sudo greenbone-feed-sync --type nasl
+sudo gvm-check-setup
+sudo greenbone-feed-sync --type nasl
+sudo grep -E '^(db_address|db_port|db_name|db_user)' /etc/gvm/ gvmd.conf 2>/dev/null
+sudo apt install gvm -y
+command -v gvm-setup
+command -v gvm-check-setup
+ls -l /usr/share/gvm/create-postgresql-database
+sudo gvm-setup

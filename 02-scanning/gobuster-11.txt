@@ -1,0 +1,4 @@
+gobuster dir -u http://192.168.56.104 -w /usr/share/seclists/Discovery/Web-Content/common.txt 2>&1 | tee gobuster-11.txt
+
+
+2026/11/26 12:53:37 wordlist file "/usr/share/seclists/Discovery/Web-Content/common.txt" does not exist: stat /usr/share/seclists/Discovery/Web-Content/common.txt: no such file or directory

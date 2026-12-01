@@ -1,0 +1,11 @@
+# Nmap 7.991 scan initiated Fri Nov 27 09:40:58 2026 as: /usr/lib/nmap/nmap -n -Pn --script vuln -p 445,3389,5985 -oN vuln_scan-01.txt 192.168.56.104
+Nmap scan report for 192.168.56.104
+Host is up (0.00069s latency).
+
+PORT     STATE    SERVICE
+445/tcp  filtered microsoft-ds
+3389/tcp filtered ms-wbt-server
+5985/tcp filtered wsman
+MAC Address: 08:00:27:FD:24:A5 (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Fri Nov 27 09:41:01 2026 -- 1 IP address (1 host up) scanned in 2.84 seconds

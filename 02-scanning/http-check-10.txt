@@ -1,0 +1,4 @@
+curl -I --connect-timeout 5 http://192.168.56.104 2>&1 | tee http-check-10.txt
+
+
+curl: (28) Connection timed out after 5002 milliseconds

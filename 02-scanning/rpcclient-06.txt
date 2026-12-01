@@ -1,0 +1,4 @@
+rpcclient -U "" -N 192.168.56.104 2>&1 | tee rpcclient-06.txt
+
+
+Cannot connect to server.  Error was NT_STATUS_IO_TIMEOUT

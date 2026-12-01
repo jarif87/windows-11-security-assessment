@@ -1,0 +1,8 @@
+# Nmap 7.991 scan initiated Thu Nov 26 12:19:13 2026 as: /usr/lib/nmap/nmap -n -sS -Pn -p- --min-rate 2000 -oN scan_full-01-retry.txt 192.168.56.104
+Nmap scan report for 192.168.56.104
+Host is up (0.00041s latency).
+All 65535 scanned ports on 192.168.56.104 are in ignored states.
+Not shown: 65535 filtered tcp ports (no-response)
+MAC Address: 08:00:27:FD:24:A5 (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Thu Nov 26 12:20:19 2026 -- 1 IP address (1 host up) scanned in 65.94 seconds

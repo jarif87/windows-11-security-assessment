@@ -1,0 +1,10 @@
+sudo arp-scan --localnet | tee arp-scan-01.txt
+
+Interface: eth0, type: EN10MB, MAC: 08:00:27:8f:a3:6d, IPv4: 192.168.56.102
+Starting arp-scan 1.10.0 with 256 hosts (https://github.com/royhills/arp-scan)
+192.168.56.1	0a:00:27:00:00:09	(Unknown: locally administered)
+192.168.56.100	08:00:27:c0:f9:43	(Unknown)
+192.168.56.104	08:00:27:fd:24:a5	(Unknown)
+
+3 packets received by filter, 0 packets dropped by kernel
+Ending arp-scan 1.10.0: 256 hosts scanned in 1.944 seconds (131.69 hosts/sec). 3 responded

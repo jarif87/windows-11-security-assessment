@@ -1,0 +1,7 @@
+nbtscan 192.168.56.0/24 | tee nbtscan-03.txt
+
+
+Doing NBT name scan for addresses from 192.168.56.0/24
+
+IP address       NetBIOS Name     Server    User             MAC address      
+------------------------------------------------------------------------------

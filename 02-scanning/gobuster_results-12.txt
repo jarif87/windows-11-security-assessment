@@ -1,0 +1,19 @@
+gobuster dir -u http://192.168.56.104 -w /usr/share/seclists/Discovery/Web-Content/common.txt -o gobuster_results-12.txt
+
+===============================================================
+Gobuster v3.8.2
+by OJ Reeves (@TheColonial) & Christian Mehlmauer (@firefart)
+===============================================================
+[+] Url:                     http://192.168.56.104
+[+] Method:                  GET
+[+] Threads:                 10
+[+] Wordlist:                /usr/share/seclists/Discovery/Web-Content/common.txt
+[+] Negative Status codes:   404
+[+] User Agent:              gobuster/3.8.2
+[+] Timeout:                 10s
+===============================================================
+Starting gobuster in directory enumeration mode
+===============================================================
+Progress: 0 / 1 (0.00%)
+2026/11/27 06:00:49 error on running gobuster on http://192.168.56.104/: timeout occurred during the request
+                                                                                                                

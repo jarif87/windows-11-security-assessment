@@ -1,0 +1,26 @@
+netexec smb 192.168.56.104 -u '' -p '' --shares 2>&1 | tee netexec_anonymous-07.txt
+
+
+[*] First time use detected
+[*] Creating home directory structure
+[*] Creating missing folder logs
+[*] Creating missing folder modules
+[*] Creating missing folder workspaces
+[*] Creating missing folder obfuscated_scripts
+[*] Creating missing folder screenshots
+[*] Creating missing folder logs/sam
+[*] Creating missing folder logs/lsa
+[*] Creating missing folder logs/ntds
+[*] Creating missing folder logs/dpapi
+[*] Creating default workspace
+[*] Initializing RDP protocol database
+[*] Initializing WMI protocol database
+[*] Initializing WINRM protocol database
+[*] Initializing LDAP protocol database
+[*] Initializing MSSQL protocol database
+[*] Initializing VNC protocol database
+[*] Initializing SMB protocol database
+[*] Initializing FTP protocol database
+[*] Initializing SSH protocol database
+[*] Initializing NFS protocol database
+[*] Copying default configuration file
